@@ -1,0 +1,1 @@
+This is a library of useful Visio Interop code I wrote for various addon's over the years. Originally written for Visio 2007, tested in 2013. Not yet tested on Visio 2016. Should work fine, just need to add appropriate references in your solution. 
